@@ -1,2 +1,4 @@
 # Festiva-privacy
-Privacy Policy for Festiva event planning and digital invitation PWA.
+Privacy Policy — Festiva
+No login. Data stays on your phone.
+
